@@ -1,0 +1,17 @@
+VALIDNA KLASA EKVIVALENCIJE:
+
+V1 - opis: 0 <= vrednost <= 1500 - pedstavnik: 1000 - ocekivani izlaz: 195
+
+V2 - opis: 1500 < vrednost <= 5000 - predstavnik: 3000 - ocekivani izlaz: 295
+
+V3 - opis: 5000 < vrednost - predstavnik: 7000 - ocekivani izlaz: 0
+
+
+
+NEVALIDNE KLASE EKVIVALENCIJE:
+
+N1 - opis: vrednost < 0 - predstavnik: -100 - ocekivani izlaz: greska/odbijanje unosa
+
+N2 - opis: tekst - predstavnik: "abc" - ocekivani izlaz: greska
+
+N3 - opis: null - predstavnik: null - ocekivani izlaz: greska 
